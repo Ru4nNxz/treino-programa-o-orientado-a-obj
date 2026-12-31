@@ -15,13 +15,10 @@ namespace Empresa
 
             List<Trabalhador> listaTrabalhadores = new List<Trabalhador>();
 
-
             char op = 'n';
-
 
             do
             {
-
 
                 Console.WriteLine("Digite o nome do trabalhador:  ");
                 string NameTrab = Console.ReadLine()!;
@@ -116,10 +113,8 @@ namespace Empresa
                 }
 
             }while(op != 's');
-            
-            
+                        
         }
-
         
     }
 }

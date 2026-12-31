@@ -1,4 +1,3 @@
-using System;
 using EmpresasTrabalhadores;
 
 namespace Departamento

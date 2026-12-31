@@ -1,4 +1,3 @@
-using System;
 using System.Data.Common;
 using EmpresasTrabalhadores;
 
@@ -13,7 +12,6 @@ namespace EmpresaContratos
         public double ValorHora;
         public int Horas;
         
-
 
         public HorasContrato(DateTime data, double valorHora, int horas)
         {

@@ -1,5 +1,3 @@
-using System;
-
 namespace NivelTrabalho
 {
     public enum Levels : int
